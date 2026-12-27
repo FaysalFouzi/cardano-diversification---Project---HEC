@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.vscode/
+
+# Yahoo Finance prices: not redistributed
+data/raw/ada_usd.csv
+data/raw/btc_usd.csv
+data/raw/acwi.csv
+data/clean/daily_clean.csv
